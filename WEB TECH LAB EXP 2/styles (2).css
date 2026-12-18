@@ -1,0 +1,184 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+}
+
+/* centre the form in the page */
+body {
+  min-height: 100vh;
+  background: #fff;
+}
+
+.container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px;
+}
+
+.card {
+  width: 100%;
+  max-width: 900px;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  /* teal-grey frame around the card, as in the reference */
+  outline: 10px solid #4c7484;
+}
+
+.card-header {
+  background: #eef0f2;
+  text-align: center;
+  padding: 28px 20px 22px;
+  border-bottom: 1px solid #ddd;
+}
+
+.card-header h1 {
+  font-size: 34px;
+  font-weight: 500;
+  color: #555;
+}
+
+.card-body {
+  background: #fafafa;
+  padding: 40px 55px 25px;
+}
+
+.row {
+  display: flex;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+
+.field {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.field.full {
+  flex: 1 1 100%;
+}
+
+label {
+  color: #1bba94;
+  font-size: 19px;
+  margin-bottom: 6px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 10px 14px;
+  font-size: 18px;
+  color: #333;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
+  outline: none;
+}
+
+input::placeholder {
+  color: #c9c9c9;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #1bba94;
+}
+
+textarea {
+  resize: vertical;
+}
+
+/* radio + checkbox groups */
+.options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 6px;
+}
+
+.opt {
+  color: #222;
+  font-size: 18px;
+  margin-bottom: 0;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.opt input {
+  width: 15px;
+  height: 15px;
+}
+
+/* income slider */
+.range-wrap {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  height: 46px;
+}
+
+.range-wrap input[type="range"] {
+  flex: 1;
+  accent-color: #1bba94;
+}
+
+.badge {
+  background: #1bba94;
+  color: #fff;
+  font-size: 19px;
+  padding: 6px 8px;
+  border-radius: 4px;
+  min-width: 54px;
+  text-align: center;
+}
+
+.file-input {
+  font-size: 18px;
+  color: #222;
+}
+
+/* footer */
+.card-footer {
+  background: #eef0f2;
+  border-top: 1px solid #ddd;
+  padding: 14px 55px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.create-btn {
+  background: #1bba94;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 12px 28px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.create-btn:hover {
+  background: #18a384;
+}
+
+@media (max-width: 640px) {
+  .row {
+    flex-direction: column;
+  }
+  .card-body,
+  .card-footer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
